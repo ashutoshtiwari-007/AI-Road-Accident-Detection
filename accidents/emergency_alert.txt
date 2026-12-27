@@ -1,0 +1,7 @@
+🚨 EMERGENCY ALERT 🚨
+Possible road accident detected.
+Date: 04-12-2026
+Time: 16:18:07
+Location: Government polytechnic Gaya Campus
+Status: Immediate attention required.
+Evidence Image: accidents/accident_9.jpg

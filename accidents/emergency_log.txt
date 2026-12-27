@@ -1,0 +1,129 @@
+
+================================
+🚨 ACCIDENT ALERT
+Date: 04-09-2026
+Time: 15:36:04
+Location: Demo Traffic Camera - Road 1
+Status: Possible Accident Detected
+Image: accidents/accident_1.jpg
+================================
+
+================================
+🚨 ACCIDENT ALERT
+Date: 04-09-2026
+Time: 15:40:11
+Location: Demo Traffic Camera - Road 1
+Status: Possible Accident Detected
+Image: accidents/accident_1.jpg
+Emergency Alert Generated: YES
+================================
+
+================================
+🚨 ACCIDENT ALERT
+Date: 04-09-2026
+Time: 16:02:56
+Location: Demo Traffic Camera - Road 1
+Status: Possible Accident Detected
+Image: accidents/accident_1.jpg
+Emergency Alert Generated: YES
+================================
+
+================================
+🚨 ACCIDENT ALERT
+Date: 04-09-2026
+Time: 16:03:08
+Location: Demo Traffic Camera - Road 1
+Status: Possible Accident Detected
+Image: accidents/accident_2.jpg
+Emergency Alert Generated: YES
+================================
+
+================================
+🚨 ACCIDENT ALERT
+Date: 04-09-2026
+Time: 16:03:20
+Location: Demo Traffic Camera - Road 1
+Status: Possible Accident Detected
+Image: accidents/accident_3.jpg
+Emergency Alert Generated: YES
+================================
+
+====================================
+🚨 ACCIDENT ALERT
+Date: 04-09-2026
+Time: 16:11:12
+Location: Demo Traffic Camera - Road 1
+Status: Possible Accident Detected
+Image: accidents/accident_4.jpg
+Emergency Alert Generated: YES
+====================================
+
+================================
+🚨 ACCIDENT ALERT
+Date: 04-09-2026
+Time: 20:47:44
+Location: Demo Traffic Camera - Road 1
+Status: Possible Accident Detected
+Image: accidents/accident_1.jpg
+Emergency Alert Generated: YES
+================================
+
+================================
+🚨 ACCIDENT ALERT
+Date: 04-09-2026
+Time: 20:48:38
+Location: Demo Traffic Camera - Road 1
+Status: Possible Accident Detected
+Image: accidents/accident_1.jpg
+Emergency Alert Generated: YES
+================================
+
+====================================
+🚨 ACCIDENT ALERT
+Date: 04-09-2026
+Time: 20:50:07
+Location: Demo Traffic Camera - Road 1
+Status: Possible Accident Detected
+Image: accidents/accident_5.jpg
+Emergency Alert Generated: YES
+====================================
+
+====================================
+🚨 ACCIDENT ALERT
+Date: 04-09-2026
+Time: 20:52:17
+Location: Demo Traffic Camera - Road 1
+Status: Possible Accident Detected
+Image: accidents/accident_6.jpg
+Emergency Alert Generated: YES
+====================================
+
+====================================
+🚨 ACCIDENT ALERT
+Date: 16-10-2026
+Time: 08:41:59
+Location: Demo Traffic Camera - Road 1
+Status: Possible Accident Detected
+Image: accidents/accident_7.jpg
+Emergency Alert Generated: YES
+====================================
+
+====================================
+🚨 ACCIDENT ALERT
+Date: 16-10-2026
+Time: 08:46:49
+Location: Government polytechnic Gaya Campus
+Status: Possible Accident Detected
+Image: accidents/accident_8.jpg
+Emergency Alert Generated: YES
+====================================
+
+====================================
+🚨 ACCIDENT ALERT
+Date: 04-12-2026
+Time: 16:18:07
+Location: Government polytechnic Gaya Campus
+Status: Possible Accident Detected
+Image: accidents/accident_9.jpg
+Emergency Alert Generated: YES
+====================================
